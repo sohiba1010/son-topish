@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Son Topish O'yini</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Mini O'yin</span>
+    <h1>Son Topish</h1>
+    <p class="subtitle">1 dan 100 gacha yashirilgan sonni toping</p>
+
+    <div class="stats">
+      <div class="stat-box">
+        <span class="stat-label">Urinishlar</span>
+        <strong id="attempts">0</strong>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Eng yaxshi</span>
+        <strong id="best-score">—</strong>
+      </div>
+    </div>
+
+    <form id="guess-form" class="input-group">
+      <input
+        type="number"
+        id="guess-input"
+        min="1"
+        max="100"
+        placeholder="1 - 100 orasida son"
+        required
+      />
+      <button type="submit" class="btn btn-primary">Tekshirish</button>
+    </form>
+
+    <p id="feedback" class="feedback" aria-live="polite">
+      Taxminingizni kiriting va «Tekshirish» tugmasini bosing.
+    </p>
+
+    <div id="history" class="history"></div>
+
+    <button type="button" id="restart-btn" class="btn btn-secondary">
+      Yangi o'yin
+    </button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
